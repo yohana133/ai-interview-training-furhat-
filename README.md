@@ -30,6 +30,6 @@ Recent graduates often lack confidence and experience in corporate job interview
 Furhat robot · Kotlin · Groq API · Qwen QwQ-32B · Prompt design · User study · Paired t-tests
 
 ## Team
-This project was developed as a group assignment by Yasmina Assarrar, Souraya Benhamou, Jad Charafeddine and Yohana Zemlay.
+This project was developed as a group assignment by a team of four students.
 
 **My contribution:** I managed the setup and guidance of the user study, including preparing the Furhat robot and the chatbot and guiding participants through the sessions. 
